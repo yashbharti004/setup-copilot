@@ -12,8 +12,6 @@
 [![Zod Enforced](https://img.shields.io/badge/Schema-Zod%20Enforced-306998?style=flat-square)](https://zod.dev/)
 [![Tests Passing](https://img.shields.io/badge/Tests-35%20Passing-10b981?style=flat-square)](/tests)
 
-> 📋 **Notes to the Hiring Team**: Please see [**`NOTES_FOR_HIRING_TEAM.md`**](./NOTES_FOR_HIRING_TEAM.md) for our detailed submission walkthrough, including real provider benchmarks, unfamiliar app handling, ground-truth audit ledger, and key architectural decisions.
-
 ---
 
 ## 1. Quick Start & Local Setup

@@ -9,8 +9,8 @@ export async function GET(
   { params }: { params: { slug: string } }
 ) {
   const slug = params.slug;
-  if (!slug) {
-    return NextResponse.json({ error: "Slug required" }, { status: 400 });
+  if (!slug || !/^[a-z0-9-]{1,80}$/.test(slug)) {
+    return NextResponse.json({ error: "Invalid slug" }, { status: 400 });
   }
 
   // 1. Try APM Python backend first
